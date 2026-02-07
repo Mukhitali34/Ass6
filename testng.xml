@@ -1,0 +1,13 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd" >
+<suite name="Assignment6Suite" parallel="false">
+
+    <!-- Default browser parameter; can be overridden with -Dbrowser=firefox, etc. -->
+    <parameter name="browser" value="chrome"/>
+
+    <test name="LoginTests">
+        <classes>
+            <class name="tests.LoginTests"/>
+        </classes>
+    </test>
+</suite>
+
